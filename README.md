@@ -4,6 +4,13 @@ I'm a game developer, reverse engineer, and I build language models.
 
 **How to reach me:** `_not_a_lold19` on Discord
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lold3344&theme=dark&show_icons=true&hide_border=true&count_private=true)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=lold3344&theme=dark&show_icons=true&hide_border=true&layout=compact)
+
+![GitHub Stats](https://streak-stats.demolab.com?user=lold3344&theme=dark&hide_border=true)
+
+
 ## Projects
 
 - [Adaptive Reasoning Intelligence Agent (ARIA)](https://github.com/lold3344/ARIA) - GPT-style Transformer LM written in Rust with CUDA/cuBLAS and custom PTX kernels; GGUF checkpoints, LoRA/INT4 training.
