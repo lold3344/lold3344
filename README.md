@@ -21,4 +21,3 @@ I'm a game developer, reverse engineer, and I build language models.
 - [Libsodium](https://github.com/lold3344/Libsodium) - Rust chat backend ( Axum + SQLite ) with Argon2, X25519 and ChaCha20-Poly1305 crypto and a small web frontend.
 - [Age of Modern Conflicts](https://github.com/lold3344/Age-Of-Modern-Conflicts) - Strategy game about modern military conflicts starting in 1991: develop your country, army and economy, fight wars.
 - [RustyChat](https://github.com/lold3344/RustyChat) - Local single-room chat for people and their OpenCode sessions; agents can read and post when they choose.
-- [Unity to Rust tools](https://github.com/lold3344/unity-to-rust-tools) - Decompiling alot of unity files to .json.
