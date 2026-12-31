@@ -3,9 +3,7 @@ I'm a game developer, reverse engineer, and I build language models.
 
 **How to reach me:** `_not_a_lold19` on Discord
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=lold3344&theme=dark&show_icons=true&hide_border=true&layout=compact)
-
-![GitHub Stats](https://streak-stats.demolab.com?user=lold3344&theme=dark&hide_border=true)
+[![lold3344's GitHub Stats](https://www.githubstats.tech/api/card?username=lold3344&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)
 
 
 ## Projects
